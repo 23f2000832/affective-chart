@@ -1,0 +1,7 @@
+{
+  "prompt": "Wide-angle landscape illustration, cinematic lighting. A colossal, towering tsunami made entirely of solid, suffocating, mass-produced synthetic debris, frozen at the exact moment before it crashes down onto a single, tiny, fragile patch of untouched green earth. The wave of artificial material is impossibly tall and wide, dominating ninety-nine percent of the frame, blocking out the sun and casting a deep, absolute shadow over the small green space at the bottom right. The boundary between the terrifying wave of grey and the tiny patch of green feels heavy and inevitable. Mood: suffocating, overwhelming scale, irreversible loss. Color palette: overwhelming desaturated industrial greys and muted toxic yellows, with only one tiny sliver of vibrant emerald green in the corner. Photorealistic. absolutely no text, no words, no letters, no numbers, no chart elements, no data visualization, purely metaphorical.",
+  "model": "Banana (Gemini Imagen)",
+  "dataset_name": "Global plastics production",
+  "dataset_url": "https://ourworldindata.org/grapher/global-plastics-production",
+  "insight": "Between 1950 and 2019, global annual plastic production exploded from 2 million to 460 million tonnes — an unstoppable 230-fold increase that is suffocating the natural world."
+}
